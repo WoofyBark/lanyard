@@ -457,3 +457,4 @@ Below is a curated selection of websites using Lanyard right now, check them out
 - [terrified.cc](https://terrified.cc)
 - [zeusgmj.com](https://zeusgmj.com)
 - [akryst.moe](https://akryst.moe)
+- [woofybark.wtf](https://woofybark.wtf)
